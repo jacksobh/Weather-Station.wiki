@@ -10,7 +10,8 @@ The hardest part of this project was coding the Arduino to act as a web server a
 #### Long Term Goals
 My long term goal for this project is to make the web page more user-friendly and add more sensors. Eventually, I will connect it to the world wide web so the user can access it away from home. My end goal is to implement the weather station into smart home applications.
 
-I have attached my presentation for my project in the Code tab. This is good information with pictures of the sensors I used as well as my circuit so anyone can duplicate this project. Here is a [video  link](https://youtu.be/1Zhe7r0UE70) showing my early stages when I got my sensors running. This video is not the finished project.
+#### Diagrams and Pictures
+[Here is the presentation](https://docs.google.com/a/miamioh.edu/presentation/d/18M_MLT9cbMkXnQXHhK4l4UJH7FAVBD-NMQLS2mIZUns/edit?usp=sharing) for my project. This is good information with pictures of the sensors I used as well as my circuit so anyone can duplicate this project. Here is a [video  link](https://youtu.be/1Zhe7r0UE70) showing my early stages when I got my sensors running. This video is not the finished project.
 
 
 
